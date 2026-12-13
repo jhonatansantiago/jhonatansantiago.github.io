@@ -51,7 +51,7 @@ content:
         type: rich-text
 
   - name: artigos
-    label: "Artigos e Debates"
+    label: "Artigos e Publicações"
     type: file
     path: artigos.json
     format: json

@@ -5,6 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfólio de Jhonatan Santiago, Perito Oficial Criminal especializado em Computação Forense na Polícia Científica do Estado de Goiás.">
     <meta name="keywords" content="perito criminal, computação forense, Polícia Científica, Goiás, investigação digital, Jhonatan Santiago, segurança cibernética">
+    <meta name="author" content="Jhonatan Santiago">
+    <meta name="theme-color" content="#0A0E17">
+    <link rel="canonical" href="https://peritosantiago.com.br/">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0E17' stroke='%2300B4D8' stroke-width='3'/%3E%3Cpath d='M18 24l10 8-10 8M32 42h14' fill='none' stroke='%2300B4D8' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+    <!-- Open Graph / WhatsApp / LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Jhonatan Santiago | Computação Forense">
+    <meta property="og:url" content="https://peritosantiago.com.br/">
+    <meta property="og:title" content="Jhonatan Santiago | Perito Criminal - Computação Forense">
+    <meta property="og:description" content="Coleta, preservação e análise de evidências digitais. Casos técnicos, metodologias e artigos sobre computação forense.">
+    <meta property="og:image" content="https://peritosantiago.com.br/og-cover.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jhonatan Santiago | Perito Criminal - Computação Forense">
+    <meta name="twitter:description" content="Coleta, preservação e análise de evidências digitais. Casos técnicos, metodologias e artigos sobre computação forense.">
+    <meta name="twitter:image" content="https://peritosantiago.com.br/og-cover.jpg">
+
     <title>Jhonatan Santiago | Perito Criminal - Computação Forense</title>
     
     <script src="https://cdn.tailwindcss.com"></script>
@@ -239,7 +261,7 @@
 
     <nav class="glass-nav fixed w-full z-50 transition-all duration-300" id="navbar">
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" onclick="showMainView()" class="flex items-center gap-3 group">
+            <a href="#home" onclick="navigateToSection('#home'); return false;" class="flex items-center gap-3 group">
                 <i class="fa-solid fa-fingerprint text-blue-400 text-2xl group-hover:text-blue-300 transition-colors"></i>
                 <div class="flex flex-col">
                     <span class="text-sm font-bold tracking-widest text-white">JHONATAN <span class="text-blue-400">SANTIAGO</span></span>
@@ -248,17 +270,31 @@
             </a>
             
             <div class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide" id="nav-links">
-                <a href="#home" onclick="showMainView()" class="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><i class="fa-solid fa-house text-blue-500/50"></i> INÍCIO</a>
-                <a href="#about" onclick="showMainView()" class="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><i class="fa-solid fa-id-card text-blue-500/50"></i> SOBRE</a>
-                <a href="#expertise" onclick="showMainView()" class="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><i class="fa-solid fa-microchip text-blue-500/50"></i> EXPERTISE</a>
-                <a href="#cases" onclick="showMainView()" class="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><i class="fa-solid fa-folder-open text-blue-500/50"></i> CASOS</a>
-                <a href="#blog" onclick="showMainView()" class="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><i class="fa-solid fa-terminal text-blue-500/50"></i> ARTIGOS</a>
-                <a href="#contact" onclick="showMainView()" class="px-5 py-2 bg-blue-600/20 border border-blue-500/50 hover:bg-blue-600 hover:text-white text-blue-400 rounded transition-all font-mono text-xs">CONTATO</a>
+                <a href="#home" onclick="navigateToSection('#home'); return false;" class="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><i class="fa-solid fa-house text-blue-500/50"></i> INÍCIO</a>
+                <a href="#about" onclick="navigateToSection('#about'); return false;" class="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><i class="fa-solid fa-id-card text-blue-500/50"></i> SOBRE</a>
+                <a href="#expertise" onclick="navigateToSection('#expertise'); return false;" class="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><i class="fa-solid fa-microchip text-blue-500/50"></i> EXPERTISE</a>
+                <a href="#cases" onclick="navigateToSection('#cases'); return false;" class="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><i class="fa-solid fa-folder-open text-blue-500/50"></i> CASOS</a>
+                <a href="#blog" onclick="navigateToSection('#blog'); return false;" class="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><i class="fa-solid fa-terminal text-blue-500/50"></i> ARTIGOS</a>
+                <a href="#contact" onclick="navigateToSection('#contact'); return false;" class="px-5 py-2 bg-blue-600/20 border border-blue-500/50 hover:bg-blue-600 hover:text-white text-blue-400 rounded transition-all font-mono text-xs">CONTATO</a>
             </div>
 
-            <button class="md:hidden text-2xl focus:outline-none text-gray-300 hover:text-white">
-                <i class="fa-solid fa-bars-staggered"></i>
+            <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Abrir menu de navegação" aria-expanded="false" class="md:hidden text-2xl focus:outline-none text-gray-300 hover:text-white w-10 h-10 flex items-center justify-center rounded border border-transparent hover:border-gray-700 transition-colors">
+                <i id="mobile-menu-icon" class="fa-solid fa-bars-staggered"></i>
             </button>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-gray-800/80 bg-[#0A0E17]/95 backdrop-blur-xl px-6 py-5 space-y-3 text-sm font-medium tracking-wide">
+            <a href="#home" onclick="navigateToSection('#home'); return false;" class="text-gray-300 hover:text-white py-2 flex items-center gap-3 transition-colors"><i class="fa-solid fa-house text-blue-400 w-5 text-center"></i> INÍCIO</a>
+            <a href="#about" onclick="navigateToSection('#about'); return false;" class="text-gray-300 hover:text-white py-2 flex items-center gap-3 transition-colors"><i class="fa-solid fa-id-card text-blue-400 w-5 text-center"></i> SOBRE</a>
+            <a href="#expertise" onclick="navigateToSection('#expertise'); return false;" class="text-gray-300 hover:text-white py-2 flex items-center gap-3 transition-colors"><i class="fa-solid fa-microchip text-blue-400 w-5 text-center"></i> EXPERTISE</a>
+            <a href="#cases" onclick="navigateToSection('#cases'); return false;" class="text-gray-300 hover:text-white py-2 flex items-center gap-3 transition-colors"><i class="fa-solid fa-folder-open text-blue-400 w-5 text-center"></i> CASOS</a>
+            <a href="#blog" onclick="navigateToSection('#blog'); return false;" class="text-gray-300 hover:text-white py-2 flex items-center gap-3 transition-colors"><i class="fa-solid fa-terminal text-blue-400 w-5 text-center"></i> ARTIGOS</a>
+            <div class="pt-2">
+                <a href="#contact" onclick="navigateToSection('#contact'); return false;" class="w-full py-2.5 bg-blue-600/20 border border-blue-500/50 hover:bg-blue-600 hover:text-white text-blue-400 rounded transition-all font-mono text-xs flex items-center justify-center gap-2">
+                    <i class="fa-regular fa-envelope"></i> CONTATO PROFISSIONAL
+                </a>
+            </div>
         </div>
     </nav>
 
@@ -322,7 +358,8 @@
                         </div>
 
                         <div class="relative w-full h-full rounded-xl rounded-tr-[3rem] rounded-bl-[3rem] overflow-hidden border border-white/10 glass-card shadow-2xl profile-image-inner" id="hero-image-inner">
-                            <img src="fotojhonatan.png" 
+                            <img src="fotojhonatan.jpg" 
+                                 fetchpriority="high"
                                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=800';"
                                  alt="Jhonatan Santiago - Perito Criminal" 
                                  class="w-full h-full object-cover object-top filter grayscale-[20%] hover:grayscale-0 transition-all duration-700 ease-in-out">
@@ -543,7 +580,7 @@
                     <div class="glass-card p-10 rounded-lg reveal-right border-l-2 border-l-blue-500">
                         <div class="flex items-center gap-5 mb-6 pb-6 border-b border-gray-800">
                             <div class="w-20 h-20 rounded-full border border-blue-500/30 overflow-hidden bg-gray-900 flex-shrink-0 relative">
-                                <img src="fotojhonatan.png" onerror="this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=200';" class="w-full h-full object-cover object-top filter grayscale-[20%]">
+                                <img src="fotojhonatan.jpg" loading="lazy" alt="Jhonatan Santiago" onerror="this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=200';" class="w-full h-full object-cover object-top filter grayscale-[20%]">
                             </div>
                             <div>
                                 <h4 class="text-white font-bold text-xl mb-1">Jhonatan S. Santiago</h4>
@@ -593,11 +630,11 @@
             <div class="col-span-1">
                 <span class="block text-blue-600 font-bold mb-4 uppercase tracking-widest">Navegação</span>
                 <ul class="space-y-3">
-                    <li><a href="#" onclick="showMainView(); setTimeout(()=>window.location.hash='#home',10);" class="hover:text-blue-400 transition-colors">Início</a></li>
-                    <li><a href="#" onclick="showMainView(); setTimeout(()=>window.location.hash='#about',10);" class="hover:text-blue-400 transition-colors">Sobre o Perito</a></li>
-                    <li><a href="#" onclick="showMainView(); setTimeout(()=>window.location.hash='#cases',10);" class="hover:text-blue-400 transition-colors">Casos</a></li>
-                    <li><a href="#" onclick="showMainView(); setTimeout(()=>window.location.hash='#blog',10);" class="hover:text-blue-400 transition-colors">Artigos</a></li>
-                    <li><a href="#" onclick="showMainView(); setTimeout(()=>window.location.hash='#contact',10);" class="hover:text-blue-400 transition-colors">Contato</a></li>
+                    <li><a href="#home" onclick="navigateToSection('#home'); return false;" class="hover:text-blue-400 transition-colors">Início</a></li>
+                    <li><a href="#about" onclick="navigateToSection('#about'); return false;" class="hover:text-blue-400 transition-colors">Sobre o Perito</a></li>
+                    <li><a href="#cases" onclick="navigateToSection('#cases'); return false;" class="hover:text-blue-400 transition-colors">Casos</a></li>
+                    <li><a href="#blog" onclick="navigateToSection('#blog'); return false;" class="hover:text-blue-400 transition-colors">Artigos</a></li>
+                    <li><a href="#contact" onclick="navigateToSection('#contact'); return false;" class="hover:text-blue-400 transition-colors">Contato</a></li>
                 </ul>
             </div>
             
@@ -713,6 +750,7 @@
             } finally {
                 renderCasesGrid();
                 renderArticlesGrid();
+                handleRouteFromHash();
             }
         }
 
@@ -783,17 +821,76 @@
         const mainView = document.getElementById('view-main');
         const detailView = document.getElementById('view-detail');
         const detailContainer = document.getElementById('detail-content-area');
+        let lastMainScrollY = 0;
+        let lastDetailType = 'case';
 
-        window.openDetail = function(type, index) {
+        window.toggleMobileMenu = function() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('mobile-menu-icon');
+            const btn = document.getElementById('mobile-menu-btn');
+            if (!menu) return;
+            const isHidden = menu.classList.toggle('hidden');
+            if (icon) {
+                icon.className = isHidden ? 'fa-solid fa-bars-staggered' : 'fa-solid fa-xmark';
+            }
+            if (btn) {
+                btn.setAttribute('aria-expanded', String(!isHidden));
+            }
+        };
+
+        window.closeMobileMenu = function() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('mobile-menu-icon');
+            const btn = document.getElementById('mobile-menu-btn');
+            if (menu && !menu.classList.contains('hidden')) {
+                menu.classList.add('hidden');
+                if (icon) icon.className = 'fa-solid fa-bars-staggered';
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            }
+        };
+
+        window.navigateToSection = function(sectionHash) {
+            closeMobileMenu();
+            const wasInDetail = !detailView.classList.contains('hidden');
+            if (wasInDetail) {
+                detailView.classList.add('hidden');
+                mainView.classList.remove('hidden');
+            }
+            if (window.location.hash !== sectionHash) {
+                history.pushState({ view: 'main', section: sectionHash }, '', sectionHash);
+            }
+            const targetEl = document.querySelector(sectionHash);
+            if (targetEl) {
+                targetEl.scrollIntoView({ behavior: wasInDetail ? 'instant' : 'smooth' });
+            }
+            window.dispatchEvent(new Event('scroll'));
+        };
+
+        window.openDetail = function(type, index, pushHistory = true) {
+            closeMobileMenu();
             let htmlContent = '';
+            let routeHash = '';
             if (type === 'case') {
                 const caseData = dbCasesArray[index];
                 if (!caseData) return;
                 htmlContent = generateCaseHTML(caseData);
+                routeHash = '#caso/' + encodeURIComponent(caseData.id);
             } else if (type === 'article') {
                 const articleData = dbArticlesArray[index];
                 if (!articleData) return;
                 htmlContent = generateArticleHTML(articleData);
+                routeHash = '#artigo/' + encodeURIComponent(articleData.id);
+            } else {
+                return;
+            }
+
+            if (detailView.classList.contains('hidden')) {
+                lastMainScrollY = window.scrollY;
+            }
+            lastDetailType = type;
+
+            if (pushHistory && window.location.hash !== routeHash) {
+                history.pushState({ view: 'detail', type, index }, '', routeHash);
             }
 
             detailContainer.innerHTML = htmlContent;
@@ -803,13 +900,73 @@
             window.dispatchEvent(new Event('scroll'));
         };
 
-        window.showMainView = function() {
-            if(!detailView.classList.contains('hidden')){
+        window.showMainView = function(restoreScroll = true) {
+            closeMobileMenu();
+            if (!detailView.classList.contains('hidden')) {
                 detailView.classList.add('hidden');
                 mainView.classList.remove('hidden');
+                if (restoreScroll) {
+                    if (lastMainScrollY > 0) {
+                        window.scrollTo({ top: lastMainScrollY, behavior: 'instant' });
+                    } else {
+                        const fallbackSection = document.querySelector(lastDetailType === 'article' ? '#blog' : '#cases');
+                        if (fallbackSection) fallbackSection.scrollIntoView({ behavior: 'instant' });
+                    }
+                }
                 window.dispatchEvent(new Event('scroll'));
             }
         };
+
+        window.goBackFromDetail = function() {
+            if (history.state && history.state.view === 'detail') {
+                history.back();
+            } else {
+                const fallbackHash = lastDetailType === 'article' ? '#blog' : '#cases';
+                history.replaceState({ view: 'main', section: fallbackHash }, '', fallbackHash);
+                showMainView(true);
+            }
+        };
+
+        window.copyDirectLink = function(btn) {
+            const url = window.location.href;
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(url).then(() => {
+                    const originalHTML = btn.innerHTML;
+                    btn.innerHTML = '<i class="fa-solid fa-check text-green-400"></i> LINK COPIADO';
+                    setTimeout(() => { btn.innerHTML = originalHTML; }, 2000);
+                });
+            }
+        };
+
+        function handleRouteFromHash() {
+            const hash = window.location.hash || '';
+            if (hash.startsWith('#caso/')) {
+                const targetId = decodeURIComponent(hash.slice('#caso/'.length));
+                const idx = dbCasesArray.findIndex(c => c.id === targetId);
+                if (idx !== -1) {
+                    openDetail('case', idx, false);
+                    return;
+                }
+            } else if (hash.startsWith('#artigo/')) {
+                const targetId = decodeURIComponent(hash.slice('#artigo/'.length));
+                const idx = dbArticlesArray.findIndex(a => a.id === targetId);
+                if (idx !== -1) {
+                    openDetail('article', idx, false);
+                    return;
+                }
+            }
+
+            if (!detailView.classList.contains('hidden')) {
+                const hasSection = hash && !hash.startsWith('#caso/') && !hash.startsWith('#artigo/') && document.querySelector(hash);
+                showMainView(!hasSection);
+                if (hasSection) {
+                    document.querySelector(hash).scrollIntoView({ behavior: 'instant' });
+                }
+            }
+        }
+
+        window.addEventListener('hashchange', handleRouteFromHash);
+        window.addEventListener('popstate', handleRouteFromHash);
 
         function renderLegalFooter() {
             return `
@@ -891,9 +1048,12 @@
         function generateCaseHTML(data) {
             let visibilityIcon = data.visibility === 'RESTRITO' ? '<i class="fa-solid fa-lock text-[0.6rem] mr-1"></i>' : '';
             return `
-                <div class="flex justify-between items-center mb-10 text-xs font-mono text-gray-400 uppercase tracking-widest border-b border-gray-800 pb-4">
-                    <button onclick="showMainView()" class="hover:text-blue-400 transition-colors flex items-center gap-2 bg-gray-900/50 px-3 py-1.5 rounded border border-gray-800"><i class="fa-solid fa-arrow-left"></i> VOLTAR</button>
-                    <span class="text-gray-500">${data.id}</span>
+                <div class="flex justify-between items-center mb-10 text-xs font-mono text-gray-400 uppercase tracking-widest border-b border-gray-800 pb-4 gap-3">
+                    <button onclick="goBackFromDetail()" class="hover:text-blue-400 transition-colors flex items-center gap-2 bg-gray-900/50 px-3 py-1.5 rounded border border-gray-800"><i class="fa-solid fa-arrow-left"></i> VOLTAR</button>
+                    <div class="flex items-center gap-3">
+                        <span class="text-gray-500 hidden sm:inline">${data.id}</span>
+                        <button onclick="copyDirectLink(this)" class="hover:text-blue-400 transition-colors flex items-center gap-1.5 bg-gray-900/50 px-3 py-1.5 rounded border border-gray-800"><i class="fa-solid fa-link"></i> COPIAR LINK</button>
+                    </div>
                 </div>
 
                 <div class="flex flex-wrap gap-3 mb-6">
@@ -950,9 +1110,12 @@
 
         function generateArticleHTML(data) {
             return `
-                <div class="flex justify-between items-center mb-10 text-xs font-mono text-gray-400 uppercase tracking-widest border-b border-gray-800 pb-4">
-                    <button onclick="showMainView()" class="hover:text-blue-400 transition-colors flex items-center gap-2 bg-gray-900/50 px-3 py-1.5 rounded border border-gray-800"><i class="fa-solid fa-arrow-left"></i> VOLTAR</button>
-                    <span class="text-gray-500">${data.id}</span>
+                <div class="flex justify-between items-center mb-10 text-xs font-mono text-gray-400 uppercase tracking-widest border-b border-gray-800 pb-4 gap-3">
+                    <button onclick="goBackFromDetail()" class="hover:text-blue-400 transition-colors flex items-center gap-2 bg-gray-900/50 px-3 py-1.5 rounded border border-gray-800"><i class="fa-solid fa-arrow-left"></i> VOLTAR</button>
+                    <div class="flex items-center gap-3">
+                        <span class="text-gray-500 hidden sm:inline">${data.id}</span>
+                        <button onclick="copyDirectLink(this)" class="hover:text-blue-400 transition-colors flex items-center gap-1.5 bg-gray-900/50 px-3 py-1.5 rounded border border-gray-800"><i class="fa-solid fa-link"></i> COPIAR LINK</button>
+                    </div>
                 </div>
 
                 <div class="flex flex-wrap gap-3 mb-6">
@@ -1171,6 +1334,7 @@
                 easing: 'cubic-bezier(0.5, 0, 0, 1)'
             });
             sr.reveal('.reveal-hero', { origin: 'top', distance: '10px' });
+            sr.reveal('.reveal', { interval: 100 });
             sr.reveal('.reveal-bottom', { interval: 100 });
             sr.reveal('.reveal-left', { origin: 'left', distance: '40px', interval: 150 });
             sr.reveal('.reveal-right', { origin: 'right', distance: '40px' });
