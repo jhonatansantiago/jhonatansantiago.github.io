@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#0A0E17">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0E17' stroke='%2300B4D8' stroke-width='3'/%3E%3Cpath d='M18 24l10 8-10 8M32 42h14' fill='none' stroke='%2300B4D8' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <title>404 | Evidência Não Localizada — Jhonatan Santiago</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        blue: {
+                            300: '#7ae2f5',
+                            400: '#00B4D8',
+                            500: '#00B4D8',
+                            600: '#0090ad',
+                            900: '#002C53',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0A0E17;
+            color: #e2e8f0;
+            background-image:
+                linear-gradient(rgba(10, 14, 23, 0.92), rgba(10, 14, 23, 0.92)),
+                url('data:image/svg+xml;utf8,<svg width="40" height="40" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h40v40H0z" fill="none"/><path d="M0 39.5h40" stroke="rgba(0, 180, 216, 0.06)" stroke-width="1"/><path d="M39.5 0v40" stroke="rgba(0, 180, 216, 0.06)" stroke-width="1"/></svg>');
+        }
+        .font-mono { font-family: 'Fira Code', monospace; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-blue-600 selection:text-white relative overflow-hidden">
+
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-blue-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <header class="w-full border-b border-blue-500/15 bg-[#0A0E17]/85 backdrop-blur-md z-10">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="/" class="flex items-center gap-3 group">
+                <i class="fa-solid fa-fingerprint text-blue-400 text-2xl group-hover:text-blue-300 transition-colors"></i>
+                <div class="flex flex-col">
+                    <span class="text-sm font-bold tracking-widest text-white">JHONATAN <span class="text-blue-400">SANTIAGO</span></span>
+                    <span class="text-[0.6rem] font-mono text-gray-400 uppercase tracking-widest">Perito Oficial Criminal</span>
+                </div>
+            </a>
+            <span class="text-xs font-mono text-red-400 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span> ERR_404
+            </span>
+        </div>
+    </header>
+
+    <main class="flex-grow flex items-center justify-center px-6 py-16 relative z-10">
+        <div class="max-w-2xl w-full">
+            <div class="bg-[#0f172a]/90 backdrop-blur-xl border border-blue-500/20 rounded-xl overflow-hidden shadow-2xl">
+                <div class="bg-[#1a1a2e] border-b border-[#2d2d44] p-3.5 flex items-center">
+                    <div class="flex gap-2">
+                        <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                        <span class="w-3 h-3 rounded-full bg-yellow-500"></span>
+                        <span class="w-3 h-3 rounded-full bg-green-500"></span>
+                    </div>
+                    <span class="mx-auto text-[0.65rem] font-mono text-gray-400 font-bold uppercase tracking-widest">FORENSIC_SCANNER — STATUS 404</span>
+                </div>
+
+                <div class="p-6 md:p-10">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded border border-red-500/30 bg-red-950/40 text-red-400 text-xs font-mono mb-6 uppercase tracking-widest">
+                        <i class="fa-solid fa-triangle-exclamation"></i> Setor Não Indexado
+                    </div>
+
+                    <h1 class="text-3xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">
+                        Evidência <span class="text-blue-400">Não Localizada</span>
+                    </h1>
+
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed mb-6">
+                        O endereço solicitado não consta nos registros ativos ou foi movido durante o arquivamento pericial.
+                    </p>
+
+                    <div class="bg-black/40 border border-gray-800 rounded-lg p-4 mb-8 font-mono text-xs space-y-1.5 text-gray-400 overflow-x-auto">
+                        <div class="text-blue-400">$ locate --artifact "<span id="missing-path">/desconhecido</span>"</div>
+                        <div class="text-red-400">[ERROR 404] Artefato ausente na tabela de alocação ($MFT).</div>
+                        <div class="text-gray-500">[INFO] Integridade do sistema preservada. Redirecionamento seguro disponível.</div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <a href="/" class="bg-blue-500 hover:bg-blue-400 text-gray-900 font-bold py-3 px-4 rounded flex items-center justify-center gap-2 transition-all text-sm shadow-[0_0_20px_rgba(0,180,216,0.2)]">
+                            <i class="fa-solid fa-house"></i> Início
+                        </a>
+                        <a href="/#cases" class="bg-[#1e293b] hover:bg-blue-900/40 border border-gray-700 hover:border-blue-400 text-gray-200 hover:text-white font-semibold py-3 px-4 rounded flex items-center justify-center gap-2 transition-all text-sm">
+                            <i class="fa-solid fa-folder-open text-blue-400"></i> Ver Casos
+                        </a>
+                        <a href="/#blog" class="bg-[#1e293b] hover:bg-blue-900/40 border border-gray-700 hover:border-blue-400 text-gray-200 hover:text-white font-semibold py-3 px-4 rounded flex items-center justify-center gap-2 transition-all text-sm">
+                            <i class="fa-solid fa-terminal text-blue-400"></i> Artigos
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-gray-800/80 bg-[#020408] py-5 px-6 text-center text-[0.65rem] font-mono text-gray-600 uppercase tracking-widest z-10">
+        © 2026 JHONATAN SANTIAGO · COMPUTAÇÃO FORENSE
+    </footer>
+
+    <script>
+        const el = document.getElementById('missing-path');
+        if (el && window.location.pathname) {
+            el.textContent = window.location.pathname + window.location.hash;
+        }
+    </script>
+</body>
+</html>

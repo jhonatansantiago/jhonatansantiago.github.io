@@ -28,6 +28,63 @@
     <meta name="twitter:image" content="https://peritosantiago.com.br/og-cover.jpg">
 
     <title>Jhonatan Santiago | Perito Criminal - Computação Forense</title>
+
+    <!-- Dados Estruturados Schema.org (SEO Google) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://peritosantiago.com.br/#website",
+          "url": "https://peritosantiago.com.br/",
+          "name": "Jhonatan Santiago | Computação Forense",
+          "inLanguage": "pt-BR"
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://peritosantiago.com.br/#profilepage",
+          "url": "https://peritosantiago.com.br/",
+          "name": "Jhonatan Santiago | Perito Criminal - Computação Forense",
+          "isPartOf": { "@id": "https://peritosantiago.com.br/#website" },
+          "mainEntity": { "@id": "https://peritosantiago.com.br/#person" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://peritosantiago.com.br/#person",
+          "name": "Jhonatan Santiago",
+          "alternateName": "Jhonatan Sousa Santiago",
+          "jobTitle": "Perito Oficial Criminal - Computação Forense",
+          "description": "Perito Oficial Criminal especializado em Computação Forense, coleta, preservação e análise de evidências digitais.",
+          "url": "https://peritosantiago.com.br/",
+          "image": "https://peritosantiago.com.br/fotojhonatan.jpg",
+          "email": "mailto:jhonatan@mail.uft.edu.br",
+          "address": {
+            "@type": "PostalAddress",
+            "addressRegion": "GO",
+            "addressCountry": "BR"
+          },
+          "knowsAbout": [
+            "Computação Forense",
+            "Perícia Digital",
+            "Forense em Dispositivos Móveis",
+            "Cadeia de Custódia Digital",
+            "OSINT",
+            "Resposta a Incidentes Cibernéticos"
+          ],
+          "sameAs": [
+            "https://instagram.com/jhonatansantyago",
+            "https://www.linkedin.com/in/jhonatan-sousa-santiago-555139137/"
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Analytics Leve e Sem Cookies (LGPD-friendly via GoatCounter) -->
+    <script data-goatcounter="https://peritosantiago.goatcounter.com/count"
+            data-goatcounter-settings='{"allow_local":false}'
+            async src="https://gc.zgo.at/count.js"></script>
     
     <script src="https://cdn.tailwindcss.com"></script>
     
@@ -505,6 +562,8 @@
                     </p>
                 </div>
 
+                <div id="cases-filters" class="flex flex-wrap gap-2 mb-8"></div>
+
                 <div id="cases-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     <!-- Os casos serão injetados aqui pelo JavaScript -->
                 </div>
@@ -526,6 +585,8 @@
                         >_ REGISTROS ATIVOS
                     </p>
                 </div>
+
+                <div id="articles-filters" class="flex flex-wrap gap-2 mb-8"></div>
 
                 <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                     <!-- Os artigos serão injetados aqui pelo JavaScript -->
@@ -682,7 +743,7 @@
                 "visColor": "cyan",
                 "system": "Rede Corporativa (TCP/IP)",
                 "statusVal": "Resolvido",
-                "img": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1200&auto=format&fit=crop",
+                "img": "imagens/case-2022-088.jpg",
                 "metodologia": "Análise de arquivos PCAP capturados. Identificação de protocolos utilizados, conexões suspeitas e padrões de comunicação. Reconstrução de sessões e identificação de arquivos transferidos. Correlação com logs de firewall e sistemas de detecção de intrusão.",
                 "resultado": "Mapeamento de comunicação anômala, identificação de destino dos dados exfiltrados e volume de informação comprometida. Laudo encaminhado à investigação para providências jurídicas cabíveis."
             },
@@ -697,7 +758,7 @@
                 "visColor": "cyan",
                 "system": "Smartphone Android",
                 "statusVal": "Resolvido",
-                "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop",
+                "img": "imagens/case-2023-114.jpg",
                 "metodologia": "Desmontagem técnica da placa-mãe. Aquecimento de precisão em estação de retrabalho BGA para remoção do chip eMMC sem danos térmicos aos dados. Limpeza química dos contatos e leitura RAW utilizando gravadora NAND/eMMC via pinagem ISP.",
                 "resultado": "Sucesso na obtenção da imagem física bit a bit. Quebra de padrão de bloqueio de tela via bypass na imagem gerada e extração completa de mensagens solicitadas no mandado judicial."
             }
@@ -710,7 +771,7 @@
                 "category": "Análise Técnica",
                 "readTime": "5 min de leitura",
                 "description": "A integridade das evidências digitais depende de um processo rigoroso desde a coleta até a apresentação em juízo. Entenda como a cadeia de custódia garante a validade.",
-                "img": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1200&auto=format&fit=crop",
+                "img": "imagens/l0g-2024-10-15.jpg",
                 "content": "<p>A cadeia de custódia é o pilar central de qualquer investigação forense digital. Ela documenta cada interação com a evidência desde o momento de sua coleta até sua apresentação em juízo. Sem ela, mesmo a prova mais incriminatória pode ser anulada pelo princípio jurídico da teoria dos frutos da árvore envenenada.</p>"
             },
             {
@@ -719,7 +780,7 @@
                 "category": "Estudo de Caso",
                 "readTime": "6 min de leitura",
                 "description": "Como os timestamps de arquivos, logs de sistema e metadados permitem reconstruir a cronologia exata de eventos em uma investigação criminal digital.",
-                "img": "https://images.unsplash.com/photo-1605810230434-7631ac76ec81?q=80&w=1200&auto=format&fit=crop",
+                "img": "imagens/l0g-2024-09-28.jpg",
                 "content": "<p>Saber o que aconteceu em um computador é fundamental, mas determinar exatamente quando aconteceu pode mudar os rumos de uma investigação, comprovando o álibi de um suspeito ou cravando sua culpa.</p>"
             }
         ];
@@ -754,6 +815,57 @@
             }
         }
 
+        let activeCaseCategory = 'ALL';
+        let activeArticleCategory = 'ALL';
+        let caseCategoriesList = [];
+        let articleCategoriesList = [];
+
+        function renderFilterBar(items, activeCategory, containerId, handlerName) {
+            const filterContainer = document.getElementById(containerId);
+            if (!filterContainer) return [];
+            if (!items || items.length <= 1) {
+                filterContainer.innerHTML = '';
+                return [];
+            }
+
+            const counts = {};
+            items.forEach(item => {
+                const cat = (item.category || 'Geral').trim();
+                counts[cat] = (counts[cat] || 0) + 1;
+            });
+            const categories = Object.keys(counts);
+
+            const baseBtn = 'px-3.5 py-1.5 rounded text-xs font-mono transition-all border flex items-center gap-2';
+            const activeBtn = 'bg-blue-500 text-gray-900 border-blue-400 font-bold shadow-[0_0_15px_rgba(0,180,216,0.2)]';
+            const inactiveBtn = 'bg-gray-900/60 text-gray-400 border-gray-800 hover:border-blue-500/50 hover:text-white';
+
+            let html = `
+                <button onclick="${handlerName}(-1)" class="${baseBtn} ${activeCategory === 'ALL' ? activeBtn : inactiveBtn}">
+                    Todos <span class="opacity-70 text-[0.65rem]">(${items.length})</span>
+                </button>`;
+
+            categories.forEach((cat, idx) => {
+                const isActive = activeCategory === cat;
+                html += `
+                <button onclick="${handlerName}(${idx})" class="${baseBtn} ${isActive ? activeBtn : inactiveBtn}">
+                    ${cat} <span class="opacity-70 text-[0.65rem]">(${counts[cat]})</span>
+                </button>`;
+            });
+
+            filterContainer.innerHTML = html;
+            return categories;
+        }
+
+        window.setCaseCategory = function(catIdx) {
+            activeCaseCategory = catIdx === -1 ? 'ALL' : (caseCategoriesList[catIdx] || 'ALL');
+            renderCasesGrid();
+        };
+
+        window.setArticleCategory = function(catIdx) {
+            activeArticleCategory = catIdx === -1 ? 'ALL' : (articleCategoriesList[catIdx] || 'ALL');
+            renderArticlesGrid();
+        };
+
         function renderCasesGrid() {
             const container = document.getElementById('cases-grid');
             if (!dbCasesArray || dbCasesArray.length === 0) {
@@ -761,13 +873,19 @@
                 return;
             }
 
+            caseCategoriesList = renderFilterBar(dbCasesArray, activeCaseCategory, 'cases-filters', 'setCaseCategory');
+
+            const indexedCases = dbCasesArray
+                .map((caso, originalIndex) => ({ caso, originalIndex }))
+                .filter(({ caso }) => activeCaseCategory === 'ALL' || (caso.category || 'Geral').trim() === activeCaseCategory);
+
             let html = '';
-            dbCasesArray.forEach((caso, index) => {
+            indexedCases.forEach(({ caso, originalIndex }) => {
                 const visibilityIcon = caso.visibility === 'RESTRITO' ? '<i class="fa-solid fa-lock text-[0.5rem]"></i>' : '';
                 html += `
-                <div class="glass-card rounded-lg overflow-hidden flex flex-col group relative cursor-pointer" onclick="openDetail('case', ${index})">
+                <div class="glass-card rounded-lg overflow-hidden flex flex-col group relative cursor-pointer view-transition" onclick="openDetail('case', ${originalIndex})">
                     <div class="h-48 bg-gray-900 relative border-b border-gray-800 overflow-hidden">
-                        <img src="${caso.img}" class="w-full h-full object-cover opacity-50 group-hover:opacity-70 transition-transform duration-700 group-hover:scale-105 mix-blend-luminosity">
+                        <img src="${caso.img}" loading="lazy" alt="${caso.title}" class="w-full h-full object-cover opacity-50 group-hover:opacity-70 transition-transform duration-700 group-hover:scale-105 mix-blend-luminosity">
                         <div class="absolute top-4 left-4 bg-transparent text-${caso.statusColor}-400 text-[0.6rem] font-bold px-2 py-1 border border-${caso.statusColor}-700/50 rounded uppercase tracking-wider flex items-center gap-1 z-10">${caso.statusTag}</div>
                         <div class="absolute top-4 right-4 bg-transparent text-${caso.visColor}-400 text-[0.6rem] font-bold px-2 py-1 border border-${caso.visColor}-700/50 rounded uppercase tracking-wider z-10">${visibilityIcon} ${caso.visibility}</div>
                         <div class="absolute bottom-4 left-4 text-[0.65rem] font-mono text-blue-500 z-10">${caso.id}</div>
@@ -793,12 +911,18 @@
                 return;
             }
 
+            articleCategoriesList = renderFilterBar(dbArticlesArray, activeArticleCategory, 'articles-filters', 'setArticleCategory');
+
+            const indexedArticles = dbArticlesArray
+                .map((artigo, originalIndex) => ({ artigo, originalIndex }))
+                .filter(({ artigo }) => activeArticleCategory === 'ALL' || (artigo.category || 'Geral').trim() === activeArticleCategory);
+
             let html = '';
-            dbArticlesArray.forEach((artigo, index) => {
+            indexedArticles.forEach(({ artigo, originalIndex }) => {
                 html += `
-                <article class="glass-card rounded-lg overflow-hidden flex flex-col group cursor-pointer" onclick="openDetail('article', ${index})">
+                <article class="glass-card rounded-lg overflow-hidden flex flex-col group cursor-pointer view-transition" onclick="openDetail('article', ${originalIndex})">
                     <div class="h-48 bg-gray-900 relative border-b border-gray-800 overflow-hidden">
-                        <img src="${artigo.img}" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-transform duration-700 group-hover:scale-105">
+                        <img src="${artigo.img}" loading="lazy" alt="${artigo.title}" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-transform duration-700 group-hover:scale-105">
                         <div class="absolute top-4 left-4 bg-blue-900/50 text-blue-300 text-[0.6rem] font-bold px-2 py-1 border border-blue-500/30 rounded uppercase tracking-wider">${artigo.category}</div>
                     </div>
                     <div class="p-6 flex-grow flex flex-col">
@@ -866,20 +990,29 @@
             window.dispatchEvent(new Event('scroll'));
         };
 
+        function trackVirtualPageView(path, title) {
+            if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+                window.goatcounter.count({ path: path, title: title });
+            }
+        }
+
         window.openDetail = function(type, index, pushHistory = true) {
             closeMobileMenu();
             let htmlContent = '';
             let routeHash = '';
+            let pageTitle = '';
             if (type === 'case') {
                 const caseData = dbCasesArray[index];
                 if (!caseData) return;
                 htmlContent = generateCaseHTML(caseData);
                 routeHash = '#caso/' + encodeURIComponent(caseData.id);
+                pageTitle = `${caseData.id} — ${caseData.title}`;
             } else if (type === 'article') {
                 const articleData = dbArticlesArray[index];
                 if (!articleData) return;
                 htmlContent = generateArticleHTML(articleData);
                 routeHash = '#artigo/' + encodeURIComponent(articleData.id);
+                pageTitle = `${articleData.id} — ${articleData.title}`;
             } else {
                 return;
             }
@@ -893,6 +1026,9 @@
                 history.pushState({ view: 'detail', type, index }, '', routeHash);
             }
 
+            document.title = `${pageTitle} | Jhonatan Santiago`;
+            trackVirtualPageView('/' + routeHash, pageTitle);
+
             detailContainer.innerHTML = htmlContent;
             mainView.classList.add('hidden');
             detailView.classList.remove('hidden');
@@ -905,6 +1041,7 @@
             if (!detailView.classList.contains('hidden')) {
                 detailView.classList.add('hidden');
                 mainView.classList.remove('hidden');
+                document.title = 'Jhonatan Santiago | Perito Criminal - Computação Forense';
                 if (restoreScroll) {
                     if (lastMainScrollY > 0) {
                         window.scrollTo({ top: lastMainScrollY, behavior: 'instant' });
